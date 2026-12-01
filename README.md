@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi there 👋
+
+## I'm currently learning
+- [**The Odin Project**](https://www.theodinproject.com): I am currently on the [Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations), which equips you with all the important tools you need to build working websites.
+- [**CS50X**](https://pll.harvard.edu/course/cs50-introduction-computer-science): An entry-level course by Harvard, teaches programmers how to think algorithmically and solve problems efficiently. *Languages* include C, Python, SQL, and JavaScript plus CSS and HTML
+
+
 
 <!--
 **Po1ntdexter/Po1ntdexter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -6,7 +12,6 @@
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
-# The Odin Project
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
